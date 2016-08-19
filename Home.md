@@ -1,5 +1,5 @@
 # f12-keyboard
-Simple one button (F12) usb keyboard
+Simple one button (F12) usb keyboard based on [[http://ru.aliexpress.com/af/digispark-attiny85-micro-usb.html?ltype=wholesale&d=y&origin=n&isViewCP=y&catId=0&initiative_id=SB_20160818210500&SearchText=digispark+attiny85+micro+usb&blanktest=7|Digispark Attiny85 clone]].
 
 Modified examples from:
 https://hackaday.io/project/4408-emergency-lock-button
@@ -8,9 +8,6 @@ http://www.arduino.cc/playground/Code/Bounce
 http://www.arduino.cc/playground/uploads/Code/Bounce.zip
 
 https://digistump.com/wiki/digispark/tutorials/connecting
-
-Disgispark Attiny85 clone
-http://ru.aliexpress.com/item/1pcs-Digispark-kickstarter-Micro-development-board-ATTINY85-module-for-Arduino-usb/32580705554.html?ws_ab_test=searchweb201556_7,searchweb201602_1_10048_10047_10046_10045_10017_106_105_104_10060_103_414_10061_102_413_10062_10039_10057_10056_10037_10055_301_10059_10033_10058_10032,searchweb201603_4&btsid=a0f701eb-09c3-49db-8500-6dc289392abb
 
 [[https://github.com/ruslan-ohitin/f12-keyboard/blob/master/docs/img/1.parts.jpg|alt=Parts]]
 
