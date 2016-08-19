@@ -1,5 +1,5 @@
 # f12-keyboard
-Simple one button (F12) usb keyboard based on [[http://ru.aliexpress.com/af/digispark-attiny85-micro-usb.html?ltype=wholesale&d=y&origin=n&isViewCP=y&catId=0&initiative_id=SB_20160818210500&SearchText=digispark+attiny85+micro+usb&blanktest=7|Digispark Attiny85 clone]].
+Simple one button (F12) usb keyboard based on [Digispark Attiny85 clone](http://ru.aliexpress.com/af/digispark-attiny85-micro-usb.html?ltype=wholesale&d=y&origin=n&isViewCP=y&catId=0&initiative_id=SB_20160818210500&SearchText=digispark+attiny85+micro+usb&blanktest=7).
 
 Modified examples from:
 https://hackaday.io/project/4408-emergency-lock-button
